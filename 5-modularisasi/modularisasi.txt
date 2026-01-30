@@ -1,0 +1,8 @@
+MODULARISASI ESM DI NODE.JS
+
+ubah pada type file package.json menjadi
+"type": "module"
+
+MODULARISASI ESM DI BROWSER
+
+<script src="./esmodule.js" type="module">
